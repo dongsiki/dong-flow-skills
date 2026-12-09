@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "target": { "kind": "web", "location": "" },
+  "sources": [],
+  "additionalRequiredChecks": [],
+  "checks": [
+    { "id": "visual-review", "status": "not-run", "reason": "", "inputFingerprint": "", "evidence": [] },
+    { "id": "main-flow", "status": "not-run", "reason": "", "inputFingerprint": "", "evidence": [] },
+    { "id": "responsive", "status": "not-run", "reason": "", "inputFingerprint": "", "evidence": [] },
+    { "id": "keyboard", "status": "not-run", "reason": "", "inputFingerprint": "", "evidence": [] },
+    { "id": "content-states", "status": "not-run", "reason": "", "inputFingerprint": "", "evidence": [] }
+  ]
+}

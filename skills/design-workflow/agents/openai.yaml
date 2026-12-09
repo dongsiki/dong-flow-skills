@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design Workflow"
+  short_description: "목적에 맞는 레이아웃부터 디자인 지침과 화면 검증까지"
+  default_prompt: "$design-workflow 이 프로젝트의 목적에 맞는 UI를 만들고 DESIGN.md 기준으로 간격, 글자 위계, 색상과 인터랙션까지 다듬어줘."
+policy:
+  allow_implicit_invocation: true
